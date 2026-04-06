@@ -3,296 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>⚡ DEUSYON AI - VERSÃO ABSOLUTA ⚡</title>
+    <title>⚡ DEUSYON CHEAT - PAINEL RACK ⚡</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
     <style>
-        * { font-family: 'Orbitron', monospace; }
-        body { 
-            background: #000; 
-            overflow-x: hidden;
-        }
-        .bg-cyber {
-            background: radial-gradient(circle at top, #2c005e, #000000 70%);
-        }
-        .glow-text {
-            text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
-        }
-        .glow-box {
-            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5), inset 0 0 15px rgba(0, 255, 255, 0.1);
-        }
-        .btn-power {
-            background: linear-gradient(45deg, #ff0055, #0011ff);
-            transition: all 0.3s;
-        }
-        .btn-power:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 25px #ff0055;
-        }
-        .btn-download {
-            background: linear-gradient(45deg, #00c92c, #00721c);
-            animation: pulse 1.5s infinite;
-        }
-        @keyframes pulse {
-            0%, 100% { box-shadow: 0 0 15px #00c92c; }
-            50% { box-shadow: 0 0 30px #00c92c, 0 0 40px #00c92c; }
-        }
-        .divider {
-            height: 2px;
-            background: linear-gradient(90deg, transparent, #00ffff, transparent);
-        }
-        .meme {
-            font-family: 'Impact', sans-serif;
-            font-size: 30px;
-            color: white;
-            text-shadow: 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000;
-        }
+        * { font-family: "Orbitron", monospace; }
+        body { background: #000; overflow-x: hidden; }
+        .bg-hack { background: radial-gradient(circle at top, #003d1a, #000000 70%); }
+        .glow-text { text-shadow: 0 0 10px #00ff44, 0 0 20px #00ff44, 0 0 40px #00ff44; }
+        .glow-box { box-shadow: 0 0 15px rgba(0, 255, 68, 0.5), inset 0 0 15px rgba(0, 255, 68, 0.1); }
+        .btn-power { background: linear-gradient(45deg, #008f28, #004b16); transition: all 0.3s; }
+        .btn-power:hover { transform: scale(1.05); box-shadow: 0 0 25px #00ff44; }
+        .btn-adm { background: linear-gradient(45deg, #ffcc00, #ff8800); animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { box-shadow: 0 0 15px #ffcc00; } 50% { box-shadow: 0 0 30px #ffcc00, 0 0 40px #ffcc00; } }
+        .divider { height: 2px; background: linear-gradient(90deg, transparent, #00ff44, transparent); }
+        .admin-panel { background: rgba(10, 10, 10, 0.95); border: 1px solid #00ff44; }
+        .input-field { background: rgba(0,0,0,0.5); border: 1px solid #00ff44; transition: all 0.3s; }
+        .input-field:focus { border-color: #ffcc00; box-shadow: 0 0 10px #ffcc00; outline: none; }
+        .toggle-checkbox:checked { right: 0; border-color: #00ff44; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #00ff44; }
+        .menu-item { background: #0a0a0a; border: 1px solid #222; transition: all 0.2s; }
+        .menu-item:hover { border-color: #00ff44; box-shadow: 0 0 10px #00ff44; }
     </style>
 </head>
-<body class="bg-cyber text-white min-h-screen">
-
-    <!-- HEADER -->
+<body class="bg-hack text-white min-h-screen">
     <header class="text-center py-6 px-4">
-        <h1 class="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600 glow-text">
-            ⚡ DEUSYON ⚡
-        </h1>
-        <p class="text-xl md:text-2xl text-gray-300 mt-2">A INTELIGÊNCIA SUPREMA | VERSÃO 2.0</p>
-        <p class="text-yellow-400 text-sm mt-2">✅ SUPERIOR A CHAT GPT | GEMINI | QUALQUER OUTRA</p>
-        
-        <!-- BOTÃO DE BAIXAR APP -->
-        <div class="mt-6">
-            <a href="#" class="inline-block btn-download px-10 py-4 rounded-full font-bold text-xl uppercase">
-                📲 BAIXAR VERSÃO APP (APK)
-            </a>
-            <p class="text-green-400 mt-2">✅ Compatível com Android | Versão Full Premium</p>
-        </div>
-
+        <h1 class="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-green-600 glow-text">⚡ DEUSYON ⚡</h1>
+        <p class="text-xl md:text-2xl text-gray-300 mt-2">PAINEL DE CONTROLE RACK | HACK MENU</p>
+        <p class="text-green-400 text-lg mt-2 font-bold">✅ BYPASS | SAFE MODE | UNDETECTED</p>
         <div class="divider w-1/2 mx-auto my-6"></div>
     </header>
-
-    <!-- MENU DE FUNÇÕES -->
     <section class="max-w-7xl mx-auto px-4 mb-8">
-        <h2 class="text-3xl font-bold text-center mb-8 text-cyan-400">📡 CENTRAL DE OPERAÇÕES</h2>
-        
+        <h2 class="text-3xl font-bold text-center mb-8 text-green-400">📂 CENTRAL DE FUNÇÕES</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-            <button onclick="abrir('chat')" class="bg-slate-900/80 border border-cyan-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🗣️</div><h3>CHAT MESTRE</h3>
+            <button onclick="abrir("menucheat")" class="btn-power border-2 border-green-500 p-6 rounded-2xl glow-box">
+                <div class="text-5xl mb-2">🕹️</div><h3>MENU RACK</h3>
             </button>
-            <button onclick="abrir('imagem')" class="bg-slate-900/80 border border-pink-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🎨</div><h3>GERADOR 4K</h3>
+            <button onclick="abrir("paineladm")" class="bg-slate-900/80 border border-yellow-400 border-2 p-6 rounded-2xl">
+                <div class="text-5xl mb-2">👑</div><h3>PAINEL ADM</h3>
             </button>
-            <button onclick="abrir('video')" class="bg-slate-900/80 border border-purple-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🎬</div><h3>CRIADOR DE VÍDEO</h3>
+            <button onclick="abrir("chat")" class="bg-slate-900/80 border border-cyan-500/30 p-6 rounded-2xl hover:bg-slate-800">
+                <div class="text-5xl mb-2">🗣️</div><h3>SUPORTE</h3>
             </button>
-            <button onclick="abrir('codigo')" class="bg-slate-900/80 border border-green-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">👨‍💻</div><h3>ENGENHEIRO CODE</h3>
-            </button>
-            <button onclick="abrir('voz')" class="bg-slate-900/80 border border-yellow-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🔊</div><h3>VOZ REAL</h3>
-            </button>
-            <button onclick="abrir('meme')" class="bg-slate-900/80 border border-orange-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">😂</div><h3>FÁBRICA DE MEME</h3>
-            </button>
-            <button onclick="abrir('tradutor')" class="bg-slate-900/80 border border-blue-500/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🌍</div><h3>TRADUTOR</h3>
-            </button>
-            <button onclick="abrir('ferramentas')" class="bg-slate-900/80 border border-white/30 p-6 rounded-2xl hover:bg-slate-800 transition-all glow-box">
-                <div class="text-5xl mb-2">🛠️</div><h3>FERRAMENTAS TOP</h3>
+            <button onclick="abrir("config")" class="bg-slate-900/80 border border-white/30 p-6 rounded-2xl hover:bg-slate-800">
+                <div class="text-5xl mb-2">⚙️</div><h3>CONFIGS</h3>
             </button>
         </div>
     </section>
-
-    <!-- AREA DE TRABALHO -->
     <section class="max-w-6xl mx-auto px-4 pb-20">
-        <div id="area" class="bg-black/70 border-2 border-cyan-500/50 rounded-3xl p-8 min-h-[500px] glow-box">
-            
+        <div id="area" class="bg-black/70 border-2 border-green-500/50 rounded-3xl p-8 min-h-[500px] glow-box">
             <div id="tela_inicial" class="text-center">
-                <h2 class="text-4xl font-bold mb-6 text-purple-400">🤖 SISTEMA DEUSYON V2 ONLINE</h2>
-                <p class="text-xl text-gray-300 mb-4">Sistema Completo: Chat | Imagem | Vídeo | Voz | Meme | Tradutor</p>
-                <p class="text-green-400 text-2xl">📲 BAIXE O APLICATIVO LOGO ACIMA!</p>
+                <h2 class="text-4xl font-bold mb-6 text-green-400">🖥️ SISTEMA RACK ATIVADO</h2>
+                <p class="text-xl text-gray-300 mb-4">Menu Completo | Funções Leves e Pesadas</p>
+                <p class="text-yellow-400 text-2xl">🕹️ CLICA EM "MENU RACK" PARA ABRIR AS FUNÇÕES</p>
                 <div class="text-8xl mt-4 animate-bounce">👇</div>
             </div>
-
-            <!-- AREA CHAT -->
-            <div id="chat" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-cyan-400">💬 MODO CONVERSA SUPREMA</h2>
-                <div id="chatLog" class="bg-slate-900 border border-cyan-700 rounded-xl p-6 h-64 overflow-y-auto mb-4">
-                    <p class="text-green-400">DEUSYON: Olá, mestre! Eu sou a DEUSYON, a inteligência suprema. Em que posso ser útil?</p>
-                </div>
-                <div class="flex gap-2">
-                    <input type="text" id="chatInput" placeholder="Pedir qualquer coisa..." class="flex-1 bg-slate-800 border border-cyan-600 rounded-xl px-4 py-2 text-white focus:outline-none">
-                    <button onclick="enviarMsg()" class="btn-power px-6 py-2 rounded-xl font-bold">ENVIAR ⚡</button>
-                </div>
-            </div>
-
-            <!-- AREA IMAGEM -->
-            <div id="imagem" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-pink-400">🖼️ GERADOR DE REALIDADE</h2>
-                <input type="text" id="imgPrompt" placeholder="Descreva a imagem perfeita..." class="w-full bg-slate-800 border border-pink-600 rounded-xl px-4 py-2 mb-4">
-                <button onclick="gerarImg()" class="btn-power w-full py-3 rounded-xl font-bold">GERAR IMAGEM 🔥</button>
-                <div id="imgResult" class="mt-6 grid grid-cols-2 gap-4"></div>
-            </div>
-
-            <!-- AREA VIDEO -->
-            <div id="video" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-purple-400">🎬 FÁBRICA DE VÍDEOS</h2>
-                <textarea id="videoScript" rows="5" placeholder="Descreva o vídeo..." class="w-full bg-slate-800 border border-purple-600 rounded-xl p-4 mb-4"></textarea>
-                <button onclick="criarVideo()" class="btn-power w-full py-3 rounded-xl font-bold">RENDERIZAR 🎥</button>
-                <div id="videoResult" class="mt-6 text-center text-green-400 text-xl"></div>
-            </div>
-
-            <!-- AREA CODIGO -->
-            <div id="codigo" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-green-400">👨‍💻 ENGENHEIRO CODE</h2>
-                <input type="text" id="codeInput" placeholder="Ex: Crie um site..." class="w-full bg-slate-800 border border-green-600 rounded-xl px-4 py-2 mb-4">
-                <button onclick="gerarCodigo()" class="btn-power w-full py-3 rounded-xl font-bold">PROGRAMAR 💾</button>
-                <div id="codeResult" class="mt-6 bg-slate-900 p-4 rounded-xl border border-green-500 hidden"></div>
-            </div>
-
-            <!-- AREA VOZ -->
-            <div id="voz" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-yellow-400">🔊 SISTEMA DE VOZ</h2>
-                <textarea id="textoVoz" rows="4" placeholder="Escreva para eu falar..." class="w-full bg-slate-800 border border-yellow-600 rounded-xl p-4 mb-4"></textarea>
-                <button onclick="falar()" class="btn-power w-full py-3 rounded-xl font-bold">ATIVAR VOZ 🗣️</button>
-            </div>
-
-            <!-- AREA MEME -->
-            <div id="meme" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-orange-400">😂 FÁBRICA DE MEMES</h2>
-                <input type="text" id="textoTopo" placeholder="Texto de cima..." class="w-full bg-slate-800 border border-orange-600 rounded-xl px-4 py-2 mb-2">
-                <input type="text" id="textoBaixo" placeholder="Texto de baixo..." class="w-full bg-slate-800 border border-orange-600 rounded-xl px-4 py-2 mb-4">
-                <button onclick="criarMeme()" class="btn-power w-full py-3 rounded-xl font-bold">GERAR MEME 🤪</button>
-                <div id="memeResult" class="mt-6 text-center meme text-4xl bg-gradient-to-r from-blue-600 to-purple-700 p-10 rounded-xl hidden">
-                    <div id="textoMemeFinal"></div>
+            <div id="menucheat" class="hidden">
+                <h2 class="text-4xl font-bold mb-6 text-center text-green-400">🕹️ PAINEL DE FUNÇÕES</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="admin-panel p-6 rounded-xl">
+                        <h3 class="text-2xl font-bold mb-4 text-cyan-400">🔦 FUNÇÕES LIGHT</h3>
+                        <div class="space-y-4">
+                            <div class="menu-item p-4 rounded-xl flex justify-between items-center">
+                                <div><h4 class="font-bold text-white">Night Light</h4></div>
+                                <input type="checkbox" id="nightlight" class="w-6 h-6">
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-
-            <!-- AREA TRADUTOR -->
-            <div id="tradutor" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-blue-400">🌍 TRADUTOR UNIVERSAL</h2>
-                <textarea id="textoTrad" rows="4" placeholder="Cole o texto aqui..." class="w-full bg-slate-800 border border-blue-600 rounded-xl p-4 mb-4"></textarea>
-                <select id="idioma" class="w-full bg-slate-800 border border-blue-600 rounded-xl p-4 mb-4">
-                    <option value="en">Inglês</option>
-                    <option value="es">Espanhol</option>
-                    <option value="fr">Francês</option>
-                    <option value="de">Alemão</option>
-                    <option value="ja">Japonês</option>
-                </select>
-                <button onclick="traduzir()" class="btn-power w-full py-3 rounded-xl font-bold">TRADUZIR 🌐</button>
-                <div id="tradResult" class="mt-6 p-4 bg-slate-900 rounded-xl border border-blue-500 hidden"></div>
-            </div>
-
-            <!-- AREA FERRAMENTAS -->
-            <div id="ferramentas" class="hidden">
-                <h2 class="text-3xl font-bold mb-4 text-white-400">🛠️ FERRAMENTAS TOP</h2>
-                <div class="grid grid-cols-2 gap-4">
-                    <button onclick="gerarSenha()" class="bg-red-700 hover:bg-red-600 p-4 rounded-xl font-bold">🔑 GERAR SENHA</button>
-                    <button onclick="limparTudo()" class="bg-slate-700 hover:bg-slate-600 p-4 rounded-xl font-bold">🧹 LIMPAR TELA</button>
-                    <button onclick="calculadora()" class="bg-blue-700 hover:bg-blue-600 p-4 rounded-xl font-bold">🧮 CALCULADORA</button>
-                    <button onclick="infoSistema()" class="bg-green-700 hover:bg-green-600 p-4 rounded-xl font-bold">ℹ️ INFORMAÇÕES</button>
-                </div>
-                <div id="ferramentasResult" class="mt-6 p-4 bg-slate-900 rounded-xl border text-center text-xl hidden"></div>
-            </div>
-
         </div>
     </section>
-
     <script>
-        // FUNÇÃO DE TROCAR TELA
         function abrir(id) {
-            const telas = ['tela_inicial', 'chat', 'imagem', 'video', 'codigo', 'voz', 'meme', 'tradutor', 'ferramentas'];
-            telas.forEach(t => {
-                document.getElementById(t).classList.add('hidden');
-            });
-            document.getElementById(id).classList.remove('hidden');
-        }
-
-        // FUNÇÕES DO CHAT
-        function enviarMsg() {
-            const input = document.getElementById('chatInput');
-            const log = document.getElementById('chatLog');
-            if (input.value.trim() !== "") {
-                log.innerHTML += `<p class='text-cyan-300'>VOCÊ: ${input.value}</p>`;
-                setTimeout(() => {
-                    log.innerHTML += `<p class='text-green-400'>DEUSYON: Processando seu pedido com poder máximo... [Concluído]</p>`;
-                    log.scrollTop = log.scrollHeight;
-                }, 1000);
-                input.value = "";
-            }
-        }
-
-        // FUNÇÃO GERAR IMAGEM
-        function gerarImg() {
-            const result = document.getElementById('imgResult');
-            result.innerHTML = "<p class='col-span-2 text-center text-yellow-400 animate-pulse'>CONECTANDO AO SERVIDOR DE IMAGEM 4K...</p>";
-            setTimeout(() => {
-                result.innerHTML = `
-                    <div class='bg-slate-800 h-40 rounded-xl flex items-center justify-center border border-pink-500'>IMAGEM 1 (4K)</div>
-                    <div class='bg-slate-800 h-40 rounded-xl flex items-center justify-center border border-pink-500'>IMAGEM 2 (4K)</div>
-                `;
-            }, 2000);
-        }
-
-        // FUNÇÃO CRIAR VÍDEO
-        function criarVideo() {
-            const result = document.getElementById('videoResult');
-            result.innerHTML = "RENDERIZANDO VÍDEO EM ALTA DEFINIÇÃO... ⏳";
-            setTimeout(() => {
-                result.innerHTML = "✅ VÍDEO CONCLUÍDO COM SUCESSO! (DISPONÍVEL NO APP)";
-            }, 3000);
-        }
-
-        // FUNÇÃO GERAR CÓDIGO
-        function gerarCodigo() {
-            const result = document.getElementById('codeResult');
-            result.classList.remove('hidden');
-            result.innerHTML = "<p class='text-green-500'>// Gerando código otimizado...<br>const DEUSYON = 'Superior';<br>console.log('Sistema pronto.');</p>";
-        }
-
-        // FUNÇÃO FALAR
-        function falar() {
-            const texto = document.getElementById('textoVoz').value;
-            if (texto) {
-                alert("SINTETIZANDO VOZ: " + texto);
-            }
-        }
-
-        // FUNÇÃO MEME
-        function criarMeme() {
-            const topo = document.getElementById('textoTopo').value;
-            const baixo = document.getElementById('textoBaixo').value;
-            const result = document.getElementById('memeResult');
-            const textoFinal = document.getElementById('textoMemeFinal');
-            result.classList.remove('hidden');
-            textoFinal.innerHTML = `${topo}<br><br>${baixo}`;
-        }
-
-        // FUNÇÃO TRADUTOR
-        function traduzir() {
-            const result = document.getElementById('tradResult');
-            result.classList.remove('hidden');
-            result.innerHTML = "TRADUÇÃO REALIZADA COM SUCESSO PELO MOTOR DEUSYON.";
-        }
-
-        // FERRAMENTAS
-        function gerarSenha() {
-            const res = document.getElementById('ferramentasResult');
-            res.classList.remove('hidden');
-            res.innerHTML = "SENHA SEGURA: " + Math.random().toString(36).slice(-10).toUpperCase() + "⚡";
-        }
-
-        function limparTudo() {
-            location.reload();
-        }
-
-        function calculadora() {
-            const n1 = prompt("Número 1:");
-            const n2 = prompt("Número 2:");
-            alert("Resultado: " + (Number(n1) + Number(n2)));
-        }
-
-        function infoSistema() {
-            alert("DEUSYON AI - VERSÃO 2.0 ABSOLUTA\nSTATUS: ONLINE\nPODER: MÁXIMO");
+            const telas = ["tela_inicial", "menucheat", "paineladm", "chat", "config"];
+            telas.forEach(t => { document.getElementById(t).classList.add("hidden"); });
+            document.getElementById(id).classList.remove("hidden");
         }
     </script>
 </body>
